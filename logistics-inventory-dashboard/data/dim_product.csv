@@ -1,0 +1,106 @@
+sku,product_name,category,product_line,color,collection,unit_cost_usd,retail_price_usd
+SKU0001,Aria Pump - Silver,Pumps,Aria Pump,Silver,Core,311.5,870.0
+SKU0002,Aria Pump - Black,Pumps,Aria Pump,Black,Seasonal,258.32,890.0
+SKU0003,Aria Pump - White,Pumps,Aria Pump,White,Core,283.31,800.0
+SKU0004,Stiletto 100 - Red,Pumps,Stiletto 100,Red,Core,259.49,800.0
+SKU0005,Stiletto 100 - Silver,Pumps,Stiletto 100,Silver,Seasonal,228.07,690.0
+SKU0006,Stiletto 100 - White,Pumps,Stiletto 100,White,Core,318.31,890.0
+SKU0007,Classic 85 - Nude,Pumps,Classic 85,Nude,Core,236.8,810.0
+SKU0008,Classic 85 - White,Pumps,Classic 85,White,Seasonal,310.94,870.0
+SKU0009,Classic 85 - Silver,Pumps,Classic 85,Silver,Core,244.52,770.0
+SKU0010,Point Toe - Silver,Pumps,Point Toe,Silver,Core,270.2,810.0
+SKU0011,Point Toe - Black,Pumps,Point Toe,Black,Seasonal,268.82,800.0
+SKU0012,Point Toe - White,Pumps,Point Toe,White,Seasonal,261.73,760.0
+SKU0013,Slingback - Nude,Pumps,Slingback,Nude,Core,199.22,710.0
+SKU0014,Slingback - Silver,Pumps,Slingback,Silver,Seasonal,299.41,890.0
+SKU0015,Slingback - Red,Pumps,Slingback,Red,Core,289.69,890.0
+SKU0016,Court Low - Black,Sneakers,Court Low,Black,Core,315.46,970.0
+SKU0017,Court Low - Silver,Sneakers,Court Low,Silver,Seasonal,324.29,1000.0
+SKU0018,Court Low - Red,Sneakers,Court Low,Red,Core,265.52,940.0
+SKU0019,Court High - White,Sneakers,Court High,White,Core,293.2,1030.0
+SKU0020,Court High - Silver,Sneakers,Court High,Silver,Core,283.01,850.0
+SKU0021,Court High - Nude,Sneakers,Court High,Nude,Seasonal,313.16,940.0
+SKU0022,Runner - Nude,Sneakers,Runner,Nude,Core,232.64,810.0
+SKU0023,Runner - Red,Sneakers,Runner,Red,Core,289.97,990.0
+SKU0024,Runner - White,Sneakers,Runner,White,Core,308.85,920.0
+SKU0025,Spike Low - Black,Sneakers,Spike Low,Black,Core,275.53,960.0
+SKU0026,Spike Low - Nude,Sneakers,Spike Low,Nude,Seasonal,282.15,800.0
+SKU0027,Spike Low - White,Sneakers,Spike Low,White,Core,350.38,980.0
+SKU0028,Trainer - White,Sneakers,Trainer,White,Core,258.94,900.0
+SKU0029,Trainer - Nude,Sneakers,Trainer,Nude,Core,308.04,1040.0
+SKU0030,Trainer - Black,Sneakers,Trainer,Black,Core,252.96,860.0
+SKU0031,Penny - White,Loafers,Penny,White,Seasonal,277.72,850.0
+SKU0032,Penny - Nude,Loafers,Penny,Nude,Core,288.2,920.0
+SKU0033,Penny - Black,Loafers,Penny,Black,Core,223.66,730.0
+SKU0034,Horsebit - White,Loafers,Horsebit,White,Core,318.61,900.0
+SKU0035,Horsebit - Red,Loafers,Horsebit,Red,Core,294.55,900.0
+SKU0036,Horsebit - Black,Loafers,Horsebit,Black,Seasonal,232.57,730.0
+SKU0037,Driver Moc - White,Loafers,Driver Moc,White,Seasonal,283.39,870.0
+SKU0038,Driver Moc - Black,Loafers,Driver Moc,Black,Core,263.61,860.0
+SKU0039,Driver Moc - Nude,Loafers,Driver Moc,Nude,Core,247.92,880.0
+SKU0040,Tassel - Silver,Loafers,Tassel,Silver,Core,219.4,760.0
+SKU0041,Tassel - White,Loafers,Tassel,White,Core,306.13,920.0
+SKU0042,Tassel - Nude,Loafers,Tassel,Nude,Seasonal,271.3,940.0
+SKU0043,Spike Loafer - White,Loafers,Spike Loafer,White,Core,308.28,890.0
+SKU0044,Spike Loafer - Silver,Loafers,Spike Loafer,Silver,Core,341.98,960.0
+SKU0045,Spike Loafer - Nude,Loafers,Spike Loafer,Nude,Core,243.39,810.0
+SKU0046,Ankle Boot - White,Boots,Ankle Boot,White,Core,402.52,1120.0
+SKU0047,Ankle Boot - Silver,Boots,Ankle Boot,Silver,Seasonal,526.9,1500.0
+SKU0048,Ankle Boot - Black,Boots,Ankle Boot,Black,Core,460.96,1510.0
+SKU0049,Knee Boot - Nude,Boots,Knee Boot,Nude,Seasonal,343.14,1140.0
+SKU0050,Knee Boot - Black,Boots,Knee Boot,Black,Core,443.43,1530.0
+SKU0051,Knee Boot - White,Boots,Knee Boot,White,Core,435.63,1480.0
+SKU0052,Lug Boot - Nude,Boots,Lug Boot,Nude,Core,407.21,1190.0
+SKU0053,Lug Boot - White,Boots,Lug Boot,White,Core,448.93,1540.0
+SKU0054,Lug Boot - Red,Boots,Lug Boot,Red,Core,322.51,1110.0
+SKU0055,Chelsea - Red,Boots,Chelsea,Red,Core,420.29,1420.0
+SKU0056,Chelsea - Silver,Boots,Chelsea,Silver,Seasonal,498.5,1470.0
+SKU0057,Chelsea - Black,Boots,Chelsea,Black,Core,410.88,1160.0
+SKU0058,Combat - Black,Boots,Combat,Black,Seasonal,470.51,1320.0
+SKU0059,Combat - Nude,Boots,Combat,Nude,Seasonal,346.85,1230.0
+SKU0060,Combat - Silver,Boots,Combat,Silver,Seasonal,389.44,1350.0
+SKU0061,Strappy - White,Sandals,Strappy,White,Seasonal,272.04,790.0
+SKU0062,Strappy - Red,Sandals,Strappy,Red,Seasonal,213.88,760.0
+SKU0063,Strappy - Black,Sandals,Strappy,Black,Seasonal,226.87,660.0
+SKU0064,Platform - Red,Sandals,Platform,Red,Seasonal,259.32,790.0
+SKU0065,Platform - Silver,Sandals,Platform,Silver,Core,232.41,740.0
+SKU0066,Platform - Nude,Sandals,Platform,Nude,Seasonal,253.05,800.0
+SKU0067,Slide - Silver,Sandals,Slide,Silver,Core,242.53,850.0
+SKU0068,Slide - Black,Sandals,Slide,Black,Core,273.32,790.0
+SKU0069,Slide - Nude,Sandals,Slide,Nude,Core,251.11,710.0
+SKU0070,Wedge - White,Sandals,Wedge,White,Core,188.73,670.0
+SKU0071,Wedge - Black,Sandals,Wedge,Black,Core,184.78,650.0
+SKU0072,Wedge - Red,Sandals,Wedge,Red,Seasonal,246.08,790.0
+SKU0073,Mule - Red,Sandals,Mule,Red,Core,253.29,860.0
+SKU0074,Mule - Silver,Sandals,Mule,Silver,Core,224.73,690.0
+SKU0075,Mule - Nude,Sandals,Mule,Nude,Core,229.32,740.0
+SKU0076,Tote - White,Leather Goods,Tote,White,Core,665.5,1880.0
+SKU0077,Tote - Red,Leather Goods,Tote,Red,Seasonal,514.23,1460.0
+SKU0078,Tote - Silver,Leather Goods,Tote,Silver,Seasonal,674.45,1970.0
+SKU0079,Crossbody - Nude,Leather Goods,Crossbody,Nude,Core,596.12,1710.0
+SKU0080,Crossbody - Red,Leather Goods,Crossbody,Red,Core,553.05,1670.0
+SKU0081,Crossbody - White,Leather Goods,Crossbody,White,Core,496.44,1560.0
+SKU0082,Clutch - Red,Leather Goods,Clutch,Red,Core,492.98,1610.0
+SKU0083,Clutch - Black,Leather Goods,Clutch,Black,Seasonal,492.08,1620.0
+SKU0084,Clutch - White,Leather Goods,Clutch,White,Seasonal,621.02,1950.0
+SKU0085,Card Holder - Red,Leather Goods,Card Holder,Red,Seasonal,574.26,1780.0
+SKU0086,Card Holder - Silver,Leather Goods,Card Holder,Silver,Core,599.66,1770.0
+SKU0087,Card Holder - Nude,Leather Goods,Card Holder,Nude,Seasonal,530.26,1520.0
+SKU0088,Backpack - Red,Leather Goods,Backpack,Red,Seasonal,418.67,1460.0
+SKU0089,Backpack - White,Leather Goods,Backpack,White,Core,692.02,1940.0
+SKU0090,Backpack - Black,Leather Goods,Backpack,Black,Core,640.68,1870.0
+SKU0091,Lipstick - White,Beauty,Lipstick,White,Core,31.94,97.0
+SKU0092,Lipstick - Red,Beauty,Lipstick,Red,Core,29.0,89.0
+SKU0093,Lipstick - Silver,Beauty,Lipstick,Silver,Core,32.06,94.0
+SKU0094,Nail Color - Silver,Beauty,Nail Color,Silver,Seasonal,28.09,97.0
+SKU0095,Nail Color - Black,Beauty,Nail Color,Black,Core,29.27,88.0
+SKU0096,Nail Color - White,Beauty,Nail Color,White,Seasonal,31.03,93.0
+SKU0097,Fragrance - Red,Beauty,Fragrance,Red,Core,27.77,91.0
+SKU0098,Fragrance - Nude,Beauty,Fragrance,Nude,Core,31.23,88.0
+SKU0099,Fragrance - White,Beauty,Fragrance,White,Core,31.81,94.0
+SKU0100,Lip Liner - Red,Beauty,Lip Liner,Red,Core,31.01,100.0
+SKU0101,Lip Liner - Black,Beauty,Lip Liner,Black,Seasonal,37.03,104.0
+SKU0102,Lip Liner - Silver,Beauty,Lip Liner,Silver,Seasonal,29.13,88.0
+SKU0103,Lip Oil - Red,Beauty,Lip Oil,Red,Core,29.76,86.0
+SKU0104,Lip Oil - Black,Beauty,Lip Oil,Black,Core,28.7,91.0
+SKU0105,Lip Oil - White,Beauty,Lip Oil,White,Seasonal,31.17,91.0

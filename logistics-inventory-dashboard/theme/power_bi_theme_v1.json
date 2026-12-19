@@ -1,0 +1,46 @@
+{
+  "name": "Logistics Dashboard v1",
+  "dataColors": ["#C8102E", "#1A1A1A", "#8C8C8C", "#E8A0A8", "#5A0A14", "#D9D9D9", "#B8860B", "#4A4A4A"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#C8102E",
+  "good": "#2E7D32",
+  "neutral": "#B8860B",
+  "bad": "#C8102E",
+  "textClasses": {
+    "callout": { "fontSize": 32, "fontFace": "Segoe UI Semibold", "color": "#1A1A1A" },
+    "title": { "fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#1A1A1A" },
+    "header": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#1A1A1A" },
+    "label": { "fontSize": 12, "fontFace": "Segoe UI", "color": "#4A4A4A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontSize": 14, "fontColor": { "solid": { "color": "#1A1A1A" } } }],
+        "categoryAxis": [{ "fontSize": 11 }],
+        "valueAxis": [{ "fontSize": 11 }],
+        "labels": [{ "fontSize": 11 }],
+        "legend": [{ "fontSize": 11 }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E5E5" } }, "radius": 6 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F4F4F4" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "fontSize": 30, "color": { "solid": { "color": "#C8102E" } } }],
+        "categoryLabels": [{ "show": true, "fontSize": 12 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "textSize": 12 }],
+        "header": [{ "textSize": 12 }]
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+carrier_code,carrier_name,service
+UPS,UPS,Ground/2Day
+FDX,FedEx,Ground/Express
+DHL,DHL Express,International Express
+CPC,Canada Post / Purolator,Expedited
+EST,Estafeta,Dia Siguiente
+LUX,LuxCourier White Glove,White Glove

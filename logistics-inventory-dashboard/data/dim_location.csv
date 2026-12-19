@@ -1,0 +1,18 @@
+location_id,location_name,location_type,country,region,partner,serving_dc
+DC-NJ,East Coast 3PL - Secaucus,3PL DC,US,US East,Atlas Logistics,
+DC-CA,West Coast 3PL - Ontario CA,3PL DC,US,US West,Pacific Fulfillment,
+DC-TOR,Canada 3PL - Mississauga,3PL DC,CA,Canada,Maple Freight,
+DC-MEX,Mexico 3PL - Cuautitlan,3PL DC,MX,Mexico,Logistica Azteca,
+ST-NYC1,Boutique - Madison Ave,Boutique,US,US East,,DC-NJ
+ST-NYC2,Boutique - Hudson Yards,Boutique,US,US East,,DC-NJ
+ST-MIA,Boutique - Miami Design District,Boutique,US,US East,,DC-NJ
+ST-BOS,Boutique - Boston,Boutique,US,US East,,DC-NJ
+ST-CHI,Boutique - Chicago Oak St,Boutique,US,US East,,DC-NJ
+ST-LA1,Boutique - Rodeo Drive,Boutique,US,US West,,DC-CA
+ST-LA2,Boutique - South Coast Plaza,Boutique,US,US West,,DC-CA
+ST-SF,Boutique - San Francisco,Boutique,US,US West,,DC-CA
+ST-LV,Boutique - Las Vegas,Boutique,US,US West,,DC-CA
+ST-TOR,Boutique - Toronto Yorkville,Boutique,CA,Canada,,DC-TOR
+ST-VAN,Boutique - Vancouver,Boutique,CA,Canada,,DC-TOR
+ST-MEX1,Boutique - Mexico City Polanco,Boutique,MX,Mexico,,DC-MEX
+ST-MEX2,Boutique - Monterrey,Boutique,MX,Mexico,,DC-MEX

@@ -1,0 +1,52 @@
+{
+  "name": "Logistics Dashboard (black and red)",
+  "dataColors": ["#C8102E", "#1A1A1A", "#9E9E9E", "#E8A0A8", "#5A0A14", "#D6D2CC", "#B8860B", "#4A4A4A"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#C8102E",
+  "good": "#2E7D32",
+  "neutral": "#B8860B",
+  "bad": "#C8102E",
+  "textClasses": {
+    "callout": { "fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#111111" },
+    "title": { "fontSize": 13, "fontFace": "Segoe UI Semibold", "color": "#111111" },
+    "header": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#111111" },
+    "label": { "fontSize": 11, "fontFace": "Segoe UI", "color": "#5A5A5A" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false, "transparency": 100 }],
+        "border": [{ "show": false }],
+        "dropShadow": [{ "show": false }],
+        "title": [{ "show": true, "fontSize": 13, "fontColor": { "solid": { "color": "#111111" } } }],
+        "subTitle": [{ "show": false }],
+        "visualHeader": [{ "show": false }],
+        "categoryAxis": [{ "fontSize": 10, "labelColor": { "solid": { "color": "#5A5A5A" } } }],
+        "valueAxis": [{ "fontSize": 10, "labelColor": { "solid": { "color": "#5A5A5A" } }, "gridlineColor": { "solid": { "color": "#EEEEEE" } } }],
+        "labels": [{ "fontSize": 10 }],
+        "legend": [{ "fontSize": 10 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#E7E4DF" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "background": [{ "show": false }],
+        "header": [{ "show": false }],
+        "items": [{ "textSize": 11, "fontColor": { "solid": { "color": "#111111" } }, "background": { "solid": { "color": "#FFFFFF" } } }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [{ "fontSize": 11, "fontColor": { "solid": { "color": "#FFFFFF" } }, "backColor": { "solid": { "color": "#111111" } } }],
+        "values": [{ "fontSize": 11, "backColorSecondary": { "solid": { "color": "#F7F5F2" } } }],
+        "total": [{ "fontSize": 11 }]
+      }
+    }
+  }
+}
